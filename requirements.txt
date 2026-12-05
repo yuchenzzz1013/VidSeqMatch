@@ -1,0 +1,9 @@
+﻿# VidSeqMatch 运行时依赖 (与 FolderScout 相同的技术栈)
+# 安装: pip install -r requirements.txt -i https://pypi.tuna.tsinghua.edu.cn/simple
+PySide6>=6.6
+numpy
+Pillow
+opencv-python-headless
+ImageHash
+scipy
+PyWavelets
